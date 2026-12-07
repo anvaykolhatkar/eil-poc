@@ -1,0 +1,29 @@
+{
+  "name": "eil-core",
+  "version": "0.1.0",
+  "concept_types": [
+    "Component",
+    "Concept",
+    "Data Asset",
+    "Policy",
+    "Process",
+    "Role",
+    "Unclassified"
+  ],
+  "predicates": [
+    "CONTAINS",
+    "DEPENDS_ON",
+    "FEEDS",
+    "OWNS",
+    "PUBLISHES_TO",
+    "USES"
+  ],
+  "verb_map": {
+    "contains": "CONTAINS",
+    "depends on": "DEPENDS_ON",
+    "feeds": "FEEDS",
+    "owns": "OWNS",
+    "publishes to": "PUBLISHES_TO",
+    "uses": "USES"
+  }
+}
